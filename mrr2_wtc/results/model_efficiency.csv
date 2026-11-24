@@ -1,4 +1,0 @@
-Model,Params_M,InferTime_ms
-WTC-MobResNet,0.239,2.145
-ResNet,0.881,3.257
-ShuffleNet,0.183,4.099
