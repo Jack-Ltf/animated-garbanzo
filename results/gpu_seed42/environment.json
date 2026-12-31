@@ -1,0 +1,21 @@
+{
+  "device": "cuda",
+  "device_name": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "torch_version": "2.8.0+cu128",
+  "cuda_version": "12.8",
+  "cudnn_version": 91002,
+  "python_version": "3.9.25",
+  "numpy_version": "1.26.4",
+  "scipy_version": "1.13.1",
+  "netCDF4_version": "1.7.2",
+  "matplotlib_version": "3.9.4",
+  "threads": 1,
+  "interop_threads": 24,
+  "num_workers": 0,
+  "precision": "FP32",
+  "training_conv_tf32": true,
+  "latency_tf32": false,
+  "layout": "channels_last",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "executable": "python"
+}

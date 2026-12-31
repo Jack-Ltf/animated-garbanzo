@@ -1,0 +1,14 @@
+CUDA: NVIDIA GeForce RTX 5070 Ti Laptop GPU | PyTorch 2.8.0+cu128
+test_blocks_and_paired_initialization (test_ablation.AblationTests) ... ok
+test_baseline_blocks (test_models.ModelTests) ... ok
+test_fc_residual_connections (test_models.ModelTests) ... ok
+test_raw_logits_and_singleton_inference (test_models.ModelTests) ... ok
+test_wtc_sequence_and_shapes (test_models.ModelTests) ... ok
+test_synthetic_netcdf_to_checkpoints_and_reports (test_pipeline.EndToEndTests) ... ok
+test_batches_preserve_last_window (test_pipeline.FormulaTests) ... ok
+test_confusion_scores_and_threshold (test_pipeline.FormulaTests) ... ok
+test_date_and_gap_isolation (test_pipeline.FormulaTests) ... ok
+test_plot_and_table_value_rules (test_pipeline.FormulaTests) ... ok
+test_pseudo_label_boundary (test_pipeline.FormulaTests) ... ok
+Ran 11 tests in 6.632s
+OK

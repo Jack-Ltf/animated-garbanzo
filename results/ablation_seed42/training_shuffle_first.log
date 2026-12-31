@@ -1,0 +1,15 @@
+CUDA: NVIDIA GeForce RTX 5070 Ti Laptop GPU | PyTorch 2.8.0+cu128
+shufflenet-no-shuffle epoch 1/120  val_CSI=0.6461012534592219  best_epoch=1  8.6s
+shufflenet-no-shuffle epoch 2/120  val_CSI=0.7852960312296682  best_epoch=2  5.6s
+shufflenet-no-shuffle epoch 3/120  val_CSI=0.7951033165480118  best_epoch=3  5.6s
+shufflenet-no-shuffle epoch 4/120  val_CSI=0.7810074020581332  best_epoch=3  5.5s
+shufflenet-no-shuffle epoch 5/120  val_CSI=0.8110831234256927  best_epoch=5  5.6s
+shufflenet-no-shuffle epoch 6/120  val_CSI=0.8618342691849583  best_epoch=6  5.6s
+shufflenet-no-shuffle epoch 7/120  val_CSI=0.7982766579473766  best_epoch=6  5.7s
+shufflenet-no-shuffle epoch 8/120  val_CSI=0.8365259740259741  best_epoch=6  5.7s
+shufflenet-no-shuffle epoch 9/120  val_CSI=0.8305764411027569  best_epoch=6  5.4s
+shufflenet-no-shuffle epoch 10/120  val_CSI=0.8521540469973891  best_epoch=6  5.4s
+shufflenet-no-shuffle epoch 11/120  val_CSI=0.8893088552915767  best_epoch=11  5.4s
+shufflenet-no-shuffle epoch 12/120  val_CSI=0.9041464728056005  best_epoch=12  5.4s
+shufflenet-no-shuffle epoch 13/120  val_CSI=0.8553664921465969  best_epoch=12  5.5s
+shufflenet-no-shuffle epoch 14/120  val_CSI=0.8025145660840233  best_epoch=12  5.5s

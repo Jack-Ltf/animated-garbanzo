@@ -1,0 +1,6 @@
+Metric,No residual refinement,No shortcut connections,Standard 3x3 convolution
+CSI,0.9151,0.9005,0.9360
+POD,0.9672,0.9424,0.9767
+FAR,0.0555,0.0471,0.0426
+Parameters (M),0.105,0.239,0.502
+Latency (ms per 512 windows),1.196,1.724,4.392

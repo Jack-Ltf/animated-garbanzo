@@ -1,0 +1,66 @@
+[
+  {
+    "channel": "Ze",
+    "fill": 13.348625208276447,
+    "mean": 13.348625208276447,
+    "std": 8.60759605692398,
+    "n_finite": 2143454,
+    "zero_variance": false
+  },
+  {
+    "channel": "Vr",
+    "fill": -4.6850521000062475,
+    "mean": -4.6850521000062475,
+    "std": 2.50792156124881,
+    "n_finite": 2143469,
+    "zero_variance": false
+  },
+  {
+    "channel": "PL",
+    "fill": 2.719487103986688,
+    "mean": 2.719487103986688,
+    "std": 2.536116112685038,
+    "n_finite": 2143454,
+    "zero_variance": false
+  },
+  {
+    "channel": "PW",
+    "fill": 3.6485057929615006,
+    "mean": 3.6485057929615006,
+    "std": 2.3408597245348073,
+    "n_finite": 2143454,
+    "zero_variance": false
+  },
+  {
+    "channel": "PS",
+    "fill": 11.63296809515632,
+    "mean": 11.63296809515632,
+    "std": 11.611596285197377,
+    "n_finite": 2143454,
+    "zero_variance": false
+  },
+  {
+    "channel": "PSs",
+    "fill": 11.320599585786638,
+    "mean": 11.320599585786638,
+    "std": 7.866810053803202,
+    "n_finite": 2610849,
+    "zero_variance": false
+  },
+  {
+    "channel": "CS",
+    "fill": 0.8536591110666676,
+    "mean": 0.8536591110666676,
+    "std": 0.20447864358336787,
+    "n_finite": 2143469,
+    "zero_variance": false
+  },
+  {
+    "channel": "CSs",
+    "fill": 0.8578078787653913,
+    "mean": 0.8578078787653913,
+    "std": 0.19069985265523326,
+    "n_finite": 2610849,
+    "zero_variance": false
+  }
+]

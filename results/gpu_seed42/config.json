@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "batch_size": 512,
+  "epochs": 120,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "num_workers": 0,
+  "device": "cuda",
+  "warmup_passes": 20,
+  "timed_passes": 200,
+  "data_root": "data/MK12",
+  "run_kind": "formal"
+}

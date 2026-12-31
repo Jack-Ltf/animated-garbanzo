@@ -1,0 +1,6 @@
+Metric,WTC-MobResNet,ResNet,ShuffleNet
+CSI,0.9079,0.9358,0.9446
+POD,0.9816,0.9573,0.9866
+FAR,0.0764,0.0234,0.0432
+Parameters (M),0.239,0.881,0.183
+Latency (ms per 512 windows),1.774,13.803,5.948

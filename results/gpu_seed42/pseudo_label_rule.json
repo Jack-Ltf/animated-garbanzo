@@ -1,0 +1,41 @@
+{
+  "channel_order": [
+    "Ze",
+    "Vr",
+    "PL",
+    "PW",
+    "PS",
+    "PSs",
+    "CS",
+    "CSs"
+  ],
+  "coefficients": {
+    "Ze": {
+      "a": 0.145,
+      "b": 8.732,
+      "weight": 0.518
+    },
+    "PL": {
+      "a": -1.444,
+      "b": 4.646,
+      "weight": 0.835
+    },
+    "PW": {
+      "a": 1.042,
+      "b": 2.148,
+      "weight": 0.679
+    },
+    "PS": {
+      "a": -0.277,
+      "b": 10.648,
+      "weight": 0.699
+    },
+    "CSs": {
+      "a": 9.073,
+      "b": 0.648,
+      "weight": 0.731
+    }
+  },
+  "threshold": 0.5,
+  "zero_based_min_gate": 21
+}

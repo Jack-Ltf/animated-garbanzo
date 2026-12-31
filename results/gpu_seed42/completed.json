@@ -1,0 +1,5 @@
+{
+  "models": 3,
+  "epochs_per_model": 120,
+  "test": "internal"
+}

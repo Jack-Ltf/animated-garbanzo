@@ -1,0 +1,45 @@
+{
+  "seed": 42,
+  "batch_size": 512,
+  "epochs": 120,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "num_workers": 0,
+  "device": "cuda",
+  "warmup_passes": 20,
+  "timed_passes": 200,
+  "source_run": "runs/gpu_seed42",
+  "samples": {
+    "sha256": "165ee04d13c438664d6b96d2c9e5e81d1045567869a77427cc870ce83ca95d5e"
+  },
+  "variants": {
+    "wtc-no-refinement": [
+      "WTC-MobResNet",
+      "No residual refinement"
+    ],
+    "wtc-no-shortcut": [
+      "WTC-MobResNet",
+      "No shortcut connections"
+    ],
+    "wtc-standard-conv": [
+      "WTC-MobResNet",
+      "Standard 3x3 convolution"
+    ],
+    "resnet-no-shortcut": [
+      "ResNet",
+      "No shortcut connections"
+    ],
+    "shufflenet-no-shuffle": [
+      "ShuffleNet",
+      "No channel shuffle"
+    ],
+    "shufflenet-dense-pointwise": [
+      "ShuffleNet",
+      "Dense 1x1 convolution"
+    ],
+    "shufflenet-no-shortcut": [
+      "ShuffleNet",
+      "No shortcut connections"
+    ]
+  }
+}
